@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Konfiguracioni fajl sa poverljivim podacima (API kljucevi i sl.)
+config.json
+
+# Snimci ekrana napravljeni tokom rada na projektu
+screenshots/
+*.png
+*.jpg
+*.jpeg
